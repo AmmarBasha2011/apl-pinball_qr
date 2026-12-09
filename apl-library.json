@@ -1,20 +1,20 @@
 {
-  "name": "pinball_qr",
-  "package": "pinball-qr",
-  "version": "1.0.0",
-  "title": "مكتبة pinball_qr — مكتبة pinball للغة APL للغة APL",
-  "description": "مكتبة pinball للغة APL. كلمات عربية للغة APL تلف حزمة pinball.",
-  "entry": "pinball_qr_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pinball-qr"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pinball_qr"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pinball_qr"
+ "name": "pinball_qr",
+ "package": "pinball-qr",
+ "version": "1.0.0",
+ "title": "مكتبة pinball_qr للغة APL",
+ "description": "مكتبة pinball للغة APL. كلمات عربية للغة APL تلف حزمة pinball.",
+ "entry": "pinball_qr_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pinball-qr"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pinball_qr"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pinball_qr"
 }
